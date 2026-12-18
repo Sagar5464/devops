@@ -1,3 +1,5 @@
 print("Welcome to DevOps Practical!")
 print("Learning Git and GitHub")
 print("Python integration with Git")
+print("Welcome to DevOps!")
+print("Learning Git and GitHub")
