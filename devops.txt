@@ -7,3 +7,6 @@ Git is a distributed version control system.
 GitHub is a platform for hosting Git repositories.
 
 This is my first feature branch.
+Git Branching:
+A branch allows developers to work independently.
+Feature branches help develop new features without affecting main.
